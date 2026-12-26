@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050505">
+  <meta name="description" content="ZERITX — 3D Engine для игр в аниме-стилистике. Версия 0.3, C# и .NET 10.">
+  <title>ZERITX — 3D Engine</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="ZERITX home">
+      <img src="assets/icons/Logo-text.png" alt="ZERITX" class="brand-logo">
+    </a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="#features" data-i18n="navFeatures">Возможности</a>
+      <a href="#screens" data-i18n="navScreens">Скриншоты</a>
+      <a href="#requirements" data-i18n="navRequirements">Требования</a>
+      <a href="#start" data-i18n="navStart">Быстрый старт</a>
+    </nav>
+    <div class="header-actions">
+      <button class="lang-switch" id="languageToggle" type="button" aria-label="Switch language">EN</button>
+      <a class="header-download" href="#download" data-i18n="download">Скачать <span>↗</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </header>
+  <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation">
+    <a href="#features" data-i18n="navFeatures">Возможности</a><a href="#screens" data-i18n="navScreens">Скриншоты</a><a href="#requirements" data-i18n="navRequirements">Требования</a><a href="#start" data-i18n="navStart">Быстрый старт</a>
+  </nav>
+
+  <main>
+    <section class="hero section-wrap">
+      <div class="hero-orbit" aria-hidden="true"><div class="orbit-ring ring-one"></div><div class="orbit-ring ring-two"></div><div class="orbit-core"></div><div class="orbit-cross cross-a"></div><div class="orbit-cross cross-b"></div></div>
+      <div class="hero-content reveal">
+        <h1 data-i18n="heroTitle">Создавай миры.<br><span>Задавай стиль.</span></h1>
+        <p class="hero-subtitle" data-i18n="heroSubtitle">3D Engine для игр в аниме-стилистике.</p>
+        <a class="button button-primary" href="#download"><span data-i18n="download">Скачать</span><span class="button-arrow">↗</span></a>
+      </div>
+      <div class="hero-bottomline"><span>ZERITX ENGINE</span><span data-i18n="heroBottom">Инструменты для твоего следующего мира</span><span>2026</span></div>
+    </section>
+
+    <section class="intro section-wrap reveal">
+      <div class="section-heading"><span class="section-index">01 /</span><h2 data-i18n="introTitle">Движок с характером.</h2></div>
+      <div class="intro-copy"><p data-i18n="introText">ZERITX: специализированная среда для создания 3D-игр в аниме-стилистике. Знакомая основа Godot Engine 4.8, C# и инструменты, собранные вокруг выразительного визуального стиля.</p><div class="intro-meta"><span>GODOT ENGINE 4.8</span><span> C# / .NET 10</span><span>MIT LICENSE</span></div></div>
+    </section>
+
+    <section class="features section-wrap" id="features">
+      <div class="section-heading reveal"><span class="section-index">02 /</span><h2 data-i18n="featuresTitle">Всё для создания игры.</h2></div>
+      <div class="feature-grid">
+        <article class="feature-card feature-large reveal">
+          <div class="feature-visual photo-visual"><img src="assets/screenshots/launcher.webp" alt="Настоящий лаунчер ZERITX с проектом Forge_2.1"><div class="visual-caption">ZERITX LAUNCHER / PROJECT HUB</div></div>
+          <div class="feature-text"><h3 data-i18n="featureLauncher">Проекты под рукой</h3><p data-i18n="featureLauncherText">Создавай 3D C#-проекты, находи недавние работы через поиск и запускай их из лаунчера.</p></div>
+        </article>
+        <article class="feature-card reveal">
+          <div class="feature-visual photo-visual"><img src="assets/screenshots/editor-code.webp" alt="Окно редактора ZERITX с C# кодом, иерархией и консолью"><div class="visual-caption">EDITOR / C# WORKSPACE</div></div>
+          <div class="feature-text"><h3 data-i18n="featureLayout">Пространство под себя</h3><p data-i18n="featureLayoutText">Настраиваемая раскладка панелей: иерархия, инспектор, файлы и консоль.</p></div>
+        </article>
+        <article class="feature-card feature-shader reveal">
+          <div class="feature-visual photo-visual"><img src="assets/screenshots/editor-shader.webp" alt="Аниме-персонаж с шейдером ZERITX в окне редактора"><div class="visual-caption">ANIME SHADER / EDITOR VIEW</div></div>
+          <div class="feature-text"><h3 data-i18n="featureShader">Аниме-шейдер</h3><p data-i18n="featureShaderText">Toon-тени с цветом, блики, полоса на волосах, rim light, свечение и обводка.</p></div>
+        </article>
+        <article class="feature-card reveal">
+          <div class="feature-visual photo-visual"><img src="assets/screenshots/demo-scene.webp" alt="Демонстрационная 3D-сцена ZERITX"><div class="visual-caption">3D SCENE / EDITOR VIEW</div></div>
+          <div class="feature-text"><h3 data-i18n="featureDemo">Начни с демо-сцены</h3><p data-i18n="featureDemoText">Новый проект включает демонстрационную сцену с фирменным аниме-шейдером.</p></div>
+        </article>
+        <article class="feature-card reveal">
+          <div class="feature-visual photo-visual"><img src="assets/screenshots/game-splash.webp" alt="Экран загрузки проекта Forge_2.1 с заставкой ZERITX"><div class="visual-caption">PROJECT LOADING / ZERITX SPLASH</div></div>
+          <div class="feature-text"><h3 data-i18n="featureLoading">Загрузка в твоём стиле</h3><p data-i18n="featureLoadingText">Экран загрузки со сменными изображениями и анимированная заставка ZERITX при запуске лаунчера и игр.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="screens section-wrap" id="screens">
+      <div class="section-heading reveal"><span class="section-index">03 /</span><h2 data-i18n="screensTitle">Взгляни на рабочий процесс.</h2></div>
+      <p class="section-lead reveal" data-i18n="screensLead">Здесь появятся настоящие скриншоты интерфейса ZERITX.</p>
+      <div class="screens-grid actual-screens">
+        <figure class="actual-screen reveal"><img src="assets/screenshots/editor-shader.webp" alt="Аниме-персонаж и параметры материала в редакторе ZERITX"><figcaption><span data-i18n="screenOne">Редактор и аниме-шейдер</span><small>EDITOR / SHADER</small></figcaption></figure>
+        <figure class="actual-screen reveal"><img src="assets/screenshots/launcher.webp" alt="Лаунчер ZERITX с недавним проектом Forge_2.1"><figcaption><span data-i18n="screenTwo">Лаунчер проектов</span><small>PROJECT LAUNCHER</small></figcaption></figure>
+        <figure class="actual-screen reveal"><img src="assets/screenshots/demo-scene.webp" alt="Демонстрационная сцена в редакторе ZERITX"><figcaption><span data-i18n="screenThree">3D-сцена проекта</span><small>3D WORKSPACE</small></figcaption></figure>
+        <figure class="actual-screen reveal"><img src="assets/screenshots/editor-code.webp" alt="C# скрипт в редакторе ZERITX"><figcaption><span>C# / .NET WORKFLOW</span><small>CODE EDITOR</small></figcaption></figure>
+        <figure class="actual-screen reveal"><img src="assets/screenshots/game-splash.webp" alt="Заставка загрузки игры ZERITX"><figcaption><span>Заставка игры</span><small>GAME SPLASH</small></figcaption></figure>
+        <figure class="actual-screen reveal"><img src="assets/screenshots/logo.webp" alt="Точечный логотип ZERITX на чёрном фоне"><figcaption><span>Фирменный логотип</span><small>DOT MATRIX IDENTITY</small></figcaption></figure>
+      </div>
+    </section>
+
+    <section class="requirements section-wrap" id="requirements">
+      <div class="section-heading reveal"><span class="section-index">04 /</span><h2 data-i18n="requirementsTitle">Техническая сторона.</h2></div>
+      <div class="requirements-layout reveal"><div class="requirements-copy"><p data-i18n="requirementsText">ZERITX 0.3 построен на Godot Engine 4.8 и использует C# на платформе .NET 10.</p><span class="muted-note" data-i18n="requirementsNote">Подробные минимальные и рекомендуемые системные требования будут опубликованы отдельно.</span></div><div class="spec-list"><div class="spec-row"><span data-i18n="specEngine">Основа</span><strong>Godot Engine 4.8</strong></div><div class="spec-row"><span data-i18n="specLanguage">Язык скриптов</span><strong>C#</strong></div><div class="spec-row"><span data-i18n="specRuntime">Среда</span><strong>.NET 10</strong></div><div class="spec-row"><span data-i18n="specPlatforms">Платформы</span><strong>Windows · Linux · macOS</strong></div><div class="spec-row"><span data-i18n="specRequirements">Системные требования</span><strong class="placeholder-value" data-i18n="notPublished">Не опубликованы</strong></div></div></div>
+    </section>
+
+    <section class="quickstart section-wrap" id="start">
+      <div class="section-heading reveal"><span class="section-index">05 /</span><h2 data-i18n="startTitle">Первый проект начинается здесь.</h2></div>
+      <div class="steps-grid reveal"><article class="step"><span class="step-number">01</span><h3 data-i18n="stepOneTitle">Установи ZERITX</h3><p data-i18n="stepOneText">Скачай сборку для своей операционной системы. Ссылка появится после публикации.</p></article><article class="step"><span class="step-number">02</span><h3 data-i18n="stepTwoTitle">Создай проект</h3><p data-i18n="stepTwoText">Выбери создание нового 3D C#-проекта в лаунчере.</p></article><article class="step"><span class="step-number">03</span><h3 data-i18n="stepThreeTitle">Исследуй сцену</h3><p data-i18n="stepThreeText">Открой демо-сцену, изучи материалы и настрой визуальный стиль игры.</p></article></div>
+    </section>
+
+    <section class="changelog section-wrap">
+      <div class="section-heading reveal"><span class="section-index">06 /</span><h2 data-i18n="changelogTitle">История изменений.</h2></div>
+      <div class="changelog-entry reveal"><div class="release-version"><strong>0.3</strong><span data-i18n="currentVersion">Текущая версия</span></div><div class="release-content"><h3 data-i18n="releaseTitle">Ты в аниме? Теперь — да.</h3><p data-i18n="releaseText">Информация о составе изменений для этой версии пока не опубликована.</p></div><span class="release-date" data-i18n="datePlaceholder">26.12.2026</span></div>
+      <div class="changelog-entry reveal"><div class="release-version"><strong>0.2</strong><span data-i18n="currentVersion"></span></div><div class="release-content"><h3 data-i18n="releaseTitle">Оно живое. Оно работает. Оно внутри.</h3></div><span class="release-date" data-i18n="datePlaceholder">23.12.2026</span></div>
+      <div class="changelog-entry reveal"><div class="release-version"><strong>0.1</strong><span data-i18n="currentVersion"></span></div><div class="release-content"><h3 data-i18n="releaseTitle">Оно живое. Оно работает. Оно в ядре.</h3></div><span class="release-date" data-i18n="datePlaceholder">20.12.2026</span></div>
+    </section>
+
+    <section class="download-cta section-wrap" id="download"><div class="cta-pattern" aria-hidden="true"></div><div class="cta-content reveal"><img src="assets/icons/Logo-text.png" alt="" class="cta-logo" aria-hidden="true"><h2 data-i18n="ctaTitle">Твой мир. Твои правила.</h2><p data-i18n="ctaText">ZERITX скоро будет доступен для загрузки.</p><a class="button button-disabled" href="#download" aria-disabled="true"><span data-i18n="comingSoon">Скоро</span><span class="button-arrow">↗</span></a></div></section>
+  </main>
+
+  <footer class="site-footer section-wrap"><div class="footer-top"><a class="brand footer-brand" href="#top"><img src="assets/icons/Logo-text.png" alt="ZERITX" class="footer-logo"></a><a class="back-top" href="#top" data-i18n="backTop">Наверх ↑</a></div><div class="footer-bottom"><p data-i18n="footerCopyright">Основан на Godot Engine 4.8. Godot Engine распространяется под лицензией MIT.</p><a href="https://godotengine.org/license/" target="_blank" rel="noreferrer" data-i18n="licenseLink">Текст лицензии MIT ↗</a><span>© ZERITX</span></div></footer>
+</body>
+</html>
